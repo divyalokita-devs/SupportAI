@@ -1,0 +1,195 @@
+/* ======================
+   Dashboard Layout
+====================== */
+
+.dashboard{
+    display:grid;
+    grid-template-columns:250px 1fr;
+    min-height:100vh;
+}
+
+.main-content{
+    background:#f5f7fb;
+    overflow-y:auto;
+}
+
+.sidebar{
+    height:100vh;
+    position:sticky;
+    top:0;
+}
+
+/* ======================
+   Top Bar
+====================== */
+
+.topbar{
+    height:95px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 40px;
+    background:white;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.topbar h2{
+    font-size:24px;
+    font-weight:700;
+}
+
+.profile{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.profile input{
+    width:320px;
+    padding:14px 18px;
+    border:1px solid #d1d5db;
+    border-radius:12px;
+    outline:none;
+    font-size:16px;
+}
+
+.avatar{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    background:#2563eb;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:700;
+    font-size:22px;
+}
+
+/* ======================
+   Dashboard Cards
+====================== */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+    padding:30px;
+}
+
+.card{
+    background:#fff;
+    border-radius:18px;
+    padding:35px 25px;
+    text-align:center;
+    border-top:5px solid #2563eb;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    transition:.3s;
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(37,99,235,.15);
+}
+
+.card h3{
+    font-size:42px;
+    color:#2563eb;
+    margin-bottom:10px;
+}
+
+.card p{
+    color:#6b7280;
+    font-size:16px;
+}
+
+/* ======================
+   Recent Tickets
+====================== */
+
+.tickets{
+    margin:0 30px 30px;
+    background:white;
+    border-radius:18px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.ticket-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.ticket-header h3{
+    font-size:28px;
+}
+
+.ticket-header button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:12px 22px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+.ticket-header button:hover{
+    background:#1d4ed8;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#f3f4f6;
+    padding:18px;
+    text-align:left;
+}
+
+td{
+    padding:18px;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.status,
+.priority{
+    padding:8px 16px;
+    border-radius:999px;
+    font-weight:600;
+}
+
+.open{
+    background:#dbeafe;
+    color:#2563eb;
+}
+
+.pending{
+    background:#fef3c7;
+    color:#d97706;
+}
+
+.resolved{
+    background:#dcfce7;
+    color:#16a34a;
+}
+
+.high{
+    background:#fee2e2;
+    color:#dc2626;
+}
+
+.medium{
+    background:#fef3c7;
+    color:#ca8a04;
+}
+
+.low{
+    background:#dcfce7;
+    color:#16a34a;
+}

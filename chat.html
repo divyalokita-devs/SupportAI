@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SupportAI - Chats</title>
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="common.css">
+    <link rel="stylesheet" href="chat.css">
+</head>
+
+<body>
+
+<div class="chat-dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            SupportAI
+        </div>
+
+        <ul class="menu">
+
+    <li onclick="location.href='dashboard.html'">
+        <i class="fa-solid fa-house"></i>
+        Dashboard
+    </li>
+
+    <li class="active" onclick="location.href='chat.html'">
+        <i class="fa-solid fa-comments"></i>
+        Chats
+    </li>
+
+    <li onclick="location.href='tickets.html'">
+        <i class="fa-solid fa-ticket"></i>
+        Tickets
+    </li>
+
+    <li onclick="location.href='assistant.html'">
+        <i class="fa-solid fa-robot"></i>
+        AI Assistant
+    </li>
+
+    <li onclick="location.href='analytics.html'">
+        <i class="fa-solid fa-chart-column"></i>
+        Analytics
+    </li>
+
+    <li onclick="location.href='settings.html'">
+        <i class="fa-solid fa-gear"></i>
+        Settings
+    </li>
+
+</ul>
+
+    </aside>
+
+    <!-- Customer List -->
+    <section class="customers">
+
+        <h2>Chats</h2>
+
+        <div class="customer active">
+            <h4>John Smith</h4>
+            <p>Payment Failed...</p>
+        </div>
+
+        <div class="customer">
+            <h4>Emily Brown</h4>
+            <p>Refund Request...</p>
+        </div>
+
+        <div class="customer">
+            <h4>Alex Johnson</h4>
+            <p>Login Issue...</p>
+        </div>
+
+        <div class="customer">
+            <h4>Sarah Wilson</h4>
+            <p>Account Locked...</p>
+        </div>
+
+    </section>
+
+    <!-- Chat Window -->
+    <div class="chat-window">
+
+    <div class="chat-header">
+       <div>
+          <h3>John Smith</h3>
+          <span class="online">● Online</span>
+      </div>
+    </div>  
+
+    <div class="messages" id="chatMessages">
+
+        <div class="message user">
+            Hi, my payment failed.
+            <span class="time">10:30 AM</span>
+        </div>
+
+        <div class="message ai">
+            I'm checking it for you.
+            <span class="time">10:30 AM</span>
+        </div>
+
+        <div class="message user">
+            Thank you.
+            <span class="time">10:31 AM</span>
+        </div>
+
+        <!-- Add the typing animation here -->
+    <div class="typing">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+</div>
+       
+         <div class="chat-input">
+        <input
+    type="text"
+    id="chatInput"
+    placeholder="Type your message...">
+
+    <button id="sendMessage">
+       ➤
+    </button>
+        
+  </div> 
+       </div> 
+
+</main>
+
+</div>
+
+<script src="chat.js"></script>
+<script src="theme.js"></script>
+
+</body>
+</html>

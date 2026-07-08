@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SupportAI - Settings</title>
+
+<link rel="stylesheet" href="common.css">
+<link rel="stylesheet" href="settings.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<aside class="sidebar">
+
+<div class="logo">
+SupportAI
+</div>
+
+<ul class="menu">
+
+<li onclick="location.href='dashboard.html'">
+<i class="fa-solid fa-house"></i>
+Dashboard
+</li>
+
+<li onclick="location.href='chat.html'">
+<i class="fa-solid fa-comments"></i>
+Chats
+</li>
+
+<li onclick="location.href='tickets.html'">
+<i class="fa-solid fa-ticket"></i>
+Tickets
+</li>
+
+<li onclick="location.href='assistant.html'">
+<i class="fa-solid fa-robot"></i>
+AI Assistant
+</li>
+
+<li onclick="location.href='analytics.html'">
+<i class="fa-solid fa-chart-column"></i>
+Analytics
+</li>
+
+<li class="active">
+<i class="fa-solid fa-gear"></i>
+Settings
+</li>
+
+</ul>
+
+</aside>
+
+<main class="main-content">
+
+<div class="topbar">
+
+<h2>Settings</h2>
+
+<div class="profile">
+
+<input type="text" placeholder="Search Settings...">
+
+<div class="avatar">
+DL
+</div>
+
+</div>
+
+</div>
+
+<div class="settings-page">
+
+<div class="setting-card">
+
+<h3>Profile</h3>
+
+<label>Full Name</label>
+<input type="text" value="Divya Lokita">
+
+<label>Email</label>
+<input type="email" value="divya@example.com">
+
+<label>Role</label>
+<input type="text" value="Support Manager">
+
+</div>
+
+<div class="setting-card">
+
+<h3>Security</h3>
+
+<label>Current Password</label>
+<input type="password">
+
+<label>New Password</label>
+<input type="password">
+
+<label>Confirm Password</label>
+<input type="password">
+
+</div>
+
+<div class="setting-card">
+
+<h3>Preferences</h3>
+
+<div class="toggle">
+
+<span>Dark Mode</span>
+
+<label class="switch">
+
+<input type="checkbox" id="darkMode">
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+<div class="toggle">
+
+<span>Email Notifications</span>
+
+<label class="switch">
+
+<input type="checkbox" checked>
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+<div class="toggle">
+
+<span>AI Suggestions</span>
+
+<label class="switch">
+
+<input type="checkbox" checked>
+
+<span class="slider"></span>
+
+</label>
+
+</div>
+
+</div>
+
+<button class="save-btn">
+
+Save Changes
+
+</button>
+
+</div>
+
+</main>
+
+</div>
+
+<script src="settings.js"></script>
+<script src="theme.js"></script>
+
+</body>
+
+</html>

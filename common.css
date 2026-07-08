@@ -1,0 +1,343 @@
+/* =========================
+   DASHBOARD LAYOUT
+========================= */
+
+.dashboard{
+    display:grid;
+    grid-template-columns:250px 1fr;
+    height:100vh;
+}
+
+.main-content{
+    display:flex;
+    flex-direction:column;
+    overflow-y:auto;
+    background:#f5f7fb;
+}
+
+.sidebar{
+    height:100vh;
+    position:sticky;
+    top:0;
+}
+
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    width:100%;
+    height:100%;
+    margin:0;
+    padding:0;
+}
+
+body{
+    background:#f5f7fb;
+    color:#111827;
+}
+
+/* =========================
+   SIDEBAR
+========================= */
+
+.sidebar{
+    width:250px;
+    height:100vh;
+    background:#111827;
+    color:white;
+    padding:30px 20px;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    margin-bottom:50px;
+    text-align:center;
+}
+
+.menu{
+    list-style:none;
+}
+
+.menu li{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    padding:16px 20px;
+    margin-bottom:10px;
+    border-radius:12px;
+    color:#d1d5db;
+    cursor:pointer;
+    transition:.3s;
+    font-size:16px;
+}
+
+.menu li:hover{
+    background:#1e40af;
+    color:white;
+    transform:translateX(5px);
+}
+
+.menu .active{
+    background:#2563eb;
+    color:white;
+}
+
+/* =========================
+   TOPBAR
+========================= */
+
+.topbar{
+    height:80px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 30px;
+    background:white;
+    border-bottom:1px solid #e5e7eb;
+}
+
+.topbar h2{
+    font-size:22px;
+    font-weight:600;
+}
+
+.profile{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.profile input{
+    width:250px;
+    padding:12px 18px;
+    border:1px solid #d1d5db;
+    border-radius:10px;
+    outline:none;
+    font-size:16px;
+    transition:.3s;
+}
+
+.profile input:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 10px rgba(37,99,235,.2);
+}
+
+.avatar{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    background:#2563eb;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.avatar:hover{
+    transform:scale(1.08);
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+button{
+    border:none;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    transform:translateY(-2px);
+}
+
+/* =========================
+   TABLES
+========================= */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+th{
+    background:#f3f4f6;
+    font-size:15px;
+    font-weight:600;
+    text-align:left;
+    padding:16px;
+}
+
+td{
+    padding:16px;
+    font-size:15px;
+}
+
+tbody tr:hover{
+    background:#f9fafb;
+}
+
+/* =========================
+   STATUS
+========================= */
+
+.status,
+.priority{
+    padding:6px 14px;
+    border-radius:20px;
+    font-size:13px;
+    font-weight:600;
+}
+
+.open{
+    background:#dbeafe;
+    color:#2563eb;
+}
+
+.pending{
+    background:#fef3c7;
+    color:#ca8a04;
+}
+
+.resolved{
+    background:#dcfce7;
+    color:#16a34a;
+}
+
+.high{
+    background:#fee2e2;
+    color:#dc2626;
+}
+
+.medium{
+    background:#fef3c7;
+    color:#ca8a04;
+}
+
+.low{
+    background:#dcfce7;
+    color:#16a34a;
+}
+
+.toast{
+
+    position:fixed;
+    top:25px;
+    right:25px;
+    background:#22c55e;
+    color:white;
+    padding:16px 22px;
+    border-radius:12px;
+    font-weight:600;
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+    opacity:0;
+    transform:translateY(-20px);
+    transition:.3s;
+
+    z-index:9999;
+
+}
+
+.toast.show{
+
+    opacity:1;
+    transform:translateY(0);
+
+}
+
+.toast.error{
+
+    background:#ef4444;
+
+}
+
+.toast.info{
+
+    background:#2563eb;
+
+}
+
+/* =========================
+   DARK MODE
+========================= */
+
+body.dark-mode{
+    background:#111827;
+    color:white;
+}
+
+body.dark-mode .main-content{
+    background:#111827;
+}
+
+body.dark-mode .topbar{
+    background:#1f2937;
+    border-bottom:1px solid #374151;
+}
+
+body.dark-mode .topbar h2{
+    color:white;
+}
+
+body.dark-mode .profile input{
+    background:#374151;
+    color:white;
+    border:1px solid #4b5563;
+}
+
+body.dark-mode .profile input::placeholder{
+    color:#d1d5db;
+}
+
+body.dark-mode table{
+    color:white;
+}
+
+body.dark-mode th{
+    background:#374151;
+    color:white;
+}
+
+body.dark-mode td{
+    color:white;
+}
+
+body.dark-mode tbody tr:hover{
+    background:#1f2937;
+}
+
+body.dark-mode .card,
+body.dark-mode .ticket-card,
+body.dark-mode .chart,
+body.dark-mode .setting-card,
+body.dark-mode .customers,
+body.dark-mode .chat-window{
+    background:#1f2937;
+    color:white;
+}
+
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea{
+    background:#374151;
+    color:white;
+    border:1px solid #4b5563;
+}
+
+body.dark-mode button{
+    color:white;
+}

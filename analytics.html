@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SupportAI - Analytics</title>
+
+    <link rel="stylesheet" href="common.css">
+    <link rel="stylesheet" href="analytics.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            SupportAI
+        </div>
+
+        <ul class="menu">
+
+            <li onclick="location.href='dashboard.html'">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </li>
+
+            <li onclick="location.href='chat.html'">
+                <i class="fa-solid fa-comments"></i>
+                Chats
+            </li>
+
+            <li onclick="location.href='tickets.html'">
+                <i class="fa-solid fa-ticket"></i>
+                Tickets
+            </li>
+
+            <li onclick="location.href='assistant.html'">
+                <i class="fa-solid fa-robot"></i>
+                AI Assistant
+            </li>
+
+            <li class="active" onclick="location.href='analytics.html'">
+               <i class="fa-solid fa-chart-column"></i>
+              Analytics
+            </li>
+
+            <li onclick="location.href='settings.html'">
+                <i class="fa-solid fa-gear"></i>
+                Settings
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <!-- Topbar -->
+
+        <div class="topbar">
+
+            <h2>Analytics Dashboard</h2>
+
+            <div class="profile">
+
+                <div class="avatar">
+                    DL
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Cards -->
+
+        <div class="cards">
+
+            <div class="card">
+                <h3 id="totalTickets">0</h3>
+                <p>Total Tickets</p>
+            </div>
+
+            <div class="card">
+                <h3 id="openTickets">0</h3>
+                <p>Open Tickets</p>
+            </div>
+
+            <div class="card">
+                <h3 id="resolvedTickets">0</h3>
+                <p>Resolved Tickets</p>
+            </div>
+
+            <div class="card">
+                <h3 id="pendingTickets">0</h3>
+                <p>Pending Tickets</p>
+            </div>
+
+        </div>
+
+        <!-- Chart -->
+
+        <div class="chart">
+
+            <h3>Ticket Status Distribution</h3>
+
+            <canvas id="ticketChart"></canvas>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="analytics.js"></script>
+<script src="theme.js"></script>
+
+</body>
+
+</html>

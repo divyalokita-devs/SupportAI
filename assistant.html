@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SupportAI - AI Assistant</title>
+
+    <link rel="stylesheet" href="common.css">
+    <link rel="stylesheet" href="assistant.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            SupportAI
+        </div>
+
+        <ul class="menu">
+
+    <li onclick="location.href='dashboard.html'">
+        <i class="fa-solid fa-house"></i>
+        Dashboard
+    </li>
+
+    <li onclick="location.href='chat.html'">
+        <i class="fa-solid fa-comments"></i>
+        Chats
+    </li>
+
+    <li onclick="location.href='tickets.html'">
+        <i class="fa-solid fa-ticket"></i>
+        Tickets
+    </li>
+
+    <li class="active" onclick="location.href='assistant.html'">
+        <i class="fa-solid fa-robot"></i>
+        AI Assistant
+    </li>
+
+    <li onclick="location.href='analytics.html'">
+        <i class="fa-solid fa-chart-column"></i>
+        Analytics
+    </li>
+
+    <li onclick="location.href='settings.html'">
+        <i class="fa-solid fa-gear"></i>
+        Settings
+    </li>
+
+</ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <div class="topbar">
+
+            <h2>AI Assistant</h2>
+
+            <div class="profile">
+
+                <input type="text" placeholder="Ask AI...">
+
+                <div class="avatar">
+                    DL
+                </div>
+
+            </div>
+
+        </div>
+
+       <div class="assistant-chat" id="chatBox">
+
+            <div class="message user">
+                Summarize Ticket #1023
+            </div>
+
+            <div class="message ai">
+                Ticket #1023 is related to a payment failure. The customer attempted payment twice but both attempts failed due to a gateway timeout.
+            </div>
+
+            <div class="message user">
+                Generate a professional reply.
+            </div>
+
+            <div class="message ai">
+                Hello John,<br><br>
+
+                Thank you for contacting SupportAI.
+
+                We apologize for the inconvenience caused by your failed payment.
+
+                Our team has identified the issue and we're currently resolving it.
+
+                Please try again after a few minutes. If the problem continues, kindly reply to this email.
+
+                Regards,<br>
+                Support Team
+            </div>
+
+            <div class="typing">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </div>
+
+        </div>
+
+        <div class="assistant-input">
+
+            <input
+                type="text"
+                id="userMessage"
+                placeholder="Ask AI anything...">
+
+            <button id="sendBtn">
+
+            <i class="fa-solid fa-paper-plane"></i>
+
+            </button>
+
+        </div>
+
+    </main>
+
+</div>
+
+<script src="assistant.js"></script>
+<script src="theme.js"></script>
+
+</body>
+
+</html>
